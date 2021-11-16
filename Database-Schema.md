@@ -81,3 +81,11 @@
 *user_id references `Users` table
 
 *song_id references `Songs` table
+
+## `Follows`
+
+| Column Name    | Data Type | Details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
+| user_id        | int       | not null              |
+| followed_id    | int       | not null              |
