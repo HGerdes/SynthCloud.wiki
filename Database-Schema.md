@@ -1,4 +1,4 @@
-![Database Diagram](https://imgur.com/ZVSTQ5M)
+![Database Diagram](https://i.imgur.com/ZVSTQ5M.png)
 
 ## `Users`
 
