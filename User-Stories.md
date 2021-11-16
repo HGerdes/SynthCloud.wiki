@@ -4,11 +4,11 @@
 
 * As an unregistered user, I want to be able to sign up for SynthCloud via a sign-up form.
   * When I'm on the /sign-up page:
- would like to be able to enter my email, username, and password on a sign-up form.
-****I would like the website to re-direct me upon successful completion of the sign-up form.
-*****So that I can access the site's functionality
-***When I enter invalid data on the sign-up form:
-****I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+    *Iwould like to be able to enter my email, username, and password on a sign-up form.
+      *I would like the website to re-direct me upon successful completion of the sign-up form.
+        *So that I can access the site's functionality
+      * When I enter invalid data on the sign-up form:
+        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 
 #Log In
 
@@ -33,3 +33,21 @@ Log out
     * I want to be able to log out on any page:
         * After logging out, I want to be redirected to the home page
 
+# User-Stories
+## Tracks
+### Create 
+* As a logged-in user, I want to be able to post my own tracks
+  * When I'm on the /upload page:
+    * I can submit a new track
+      * So I can show off my musical talents
+### Read
+* As a logged-in / logged-out user, I want to be able to listen to tracks
+  * When I'm on /main:
+    * I can view recent uploads and search for tracks
+      * So I can find something I like
+
+### Delete
+* As a logged-in user, I should be able to delete tracks that I upload
+  * I should be able to click a delete button
+    * The button will remove my track from the site
+      
