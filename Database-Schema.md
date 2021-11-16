@@ -91,4 +91,5 @@
 | followed_id    | int       | not null              |
 
 *user_id references `Users` table
+
 *followed_id references `Users` table
