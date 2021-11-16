@@ -50,4 +50,53 @@ Log out
 * As a logged-in user, I should be able to delete tracks that I upload
   * I should be able to click a delete button
     * The button will remove my track from the site
-      
+
+
+##Albums
+### Read
+* As a logged-in user, I want to be able to see tracks organized into albums.
+  * When I'm on the `/albums/:id` page:
+    * I can see album details 
+
+### Create
+* As a logged-in user, I want to be able to create an album.
+  * When I'm on the `/album/create` page:
+    * I can create an album with a name, description, and image
+      * So that I can organize my tracks 
+ 
+### Update
+* As a logged-in user, I want to be able to edit the album I posted
+  * When I'm on the `/album/:id` page
+    * I can click an edit button and edit the name, description, and image
+      * So that I can fix all my typos
+
+### Delete
+* As a logged-in user, I want to be able to delete the album I posted
+  * When I'm on the `/album/:id` page:
+    * I can click a delete button
+      * Because my music is hot garbage
+
+##Comments
+### Read
+* As a logged-in user, I want to be able to read comments.
+  * When I'm on the `/tracks/:id` page:
+    * I can read other people's comments
+      * So that I can see what people think about my track or another user's track
+
+### Create
+* As a logged-in user, I want to be able to post a comment.
+  * When I'm on the `/tracks/:id` page:
+    * I can write a comment in the bottom of the page and submit it
+      * So that I can share my thoughts on why the track is garbage and how I would do things better
+ 
+### Update
+* As a logged-in user, I want to be able to edit the comment that I posted.
+  * When I'm on the `/tracks/:id` page:
+    * I can find my comment and click an edit button
+      * So that I can fix all my typos
+
+### Delete
+* As a logged-in user, I want to be able to delete the comment that I posted.
+  * When I'm on the `/tracks/:id` page:
+    * I can find my comment and click a delete button
+      * Because I'm not nearly as smart as I thought I was
