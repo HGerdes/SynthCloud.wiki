@@ -10,7 +10,7 @@
       * When I enter invalid data on the sign-up form:
         * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 
-#Log In
+# Log In
 
 * As a registered user, I want to be able to log in to SynthCloud via a log-in form.
   * When I'm on the /sign-in page:
@@ -28,7 +28,7 @@
     * I can click on a Demo User button to log me in and allow me access as a normal user.
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
-Log out
+# Log out
 * As a logged in user, I want to be able to easily log out through the navigation bar
     * I want to be able to log out on any page:
         * After logging out, I want to be redirected to the home page
@@ -52,7 +52,7 @@ Log out
     * The button will remove my track from the site
 
 
-##Albums
+## Albums
 ### Read
 * As a logged-in user, I want to be able to see tracks organized into albums.
   * When I'm on the `/albums/:id` page:
@@ -76,7 +76,7 @@ Log out
     * I can click a delete button
       * Because my music is hot garbage
 
-##Comments
+## Comments
 ### Read
 * As a logged-in user, I want to be able to read comments.
   * When I'm on the `/tracks/:id` page:
