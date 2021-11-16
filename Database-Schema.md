@@ -1,3 +1,5 @@
+![Database Diagram](https://imgur.com/ZVSTQ5M)
+
 ## `Users`
 
 | Column Name    | Data Type | Details               |
